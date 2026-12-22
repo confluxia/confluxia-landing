@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { drawOrbit } from "./orbit.js";
 
 function Brand() {
@@ -315,6 +315,12 @@ function FAQ() {
   );
 }
 export default function App() {
+  useLayoutEffect(() => {
+    // The browser may look for the fragment before React mounts the sections.
+    const id = window.location.hash.slice(1);
+    if (id) document.getElementById(id)?.scrollIntoView({ behavior: "instant" });
+  }, []);
+
   return (
     <>
       <svg xmlns="http://www.w3.org/2000/svg" style={{ display: "none" }}>
