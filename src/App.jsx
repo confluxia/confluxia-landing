@@ -9,9 +9,12 @@ function Brand() {
     </a>
   );
 }
+// The web app, fixed when the page is built.
+const appUrl = import.meta.env.VITE_APP_URL?.trim() || "https://app.confluxia.io";
+
 function LaunchApp() {
   return (
-    <a className="button" href="https://app.confluxia.io">
+    <a className="button" href={appUrl}>
       Launch app{" "}
       <svg viewBox="0 0 24 24">
         <use href="#arrow" />
