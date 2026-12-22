@@ -293,7 +293,61 @@ details[open] summary:after {
 details p {
   margin-top: 14px;
 }
+#roadmap {
+  border-bottom: 1px solid var(--line);
+}
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  list-style: none;
+  padding: 0;
+  margin: 52px 0 0;
+}
+.timeline li {
+  position: relative;
+  padding: 30px 24px 0 0;
+  border-top: 2px solid var(--line);
+}
+.timeline li::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: 0;
+  width: 10px;
+  height: 10px;
+  border: 2px solid #8daed5;
+  background: white;
+  border-radius: 50%;
+}
+.timeline [aria-current]::before {
+  background: var(--blue);
+  border-color: var(--blue);
+  box-shadow: 0 0 0 6px #e3efff;
+}
+.timeline li:not([aria-current]) small {
+  color: var(--muted);
+}
+.timeline h3 {
+  margin-top: 12px;
+}
 @media (max-width: 900px) {
+  .timeline {
+    grid-template-columns: 1fr;
+    margin: 36px 0 0 7px;
+  }
+  .timeline li {
+    border-top: 0;
+    border-left: 2px solid var(--line);
+    padding: 0 0 32px 24px;
+  }
+  .timeline li:last-child {
+    border-color: transparent;
+    padding-bottom: 0;
+  }
+  .timeline li::before {
+    left: -8px;
+    top: 3px;
+  }
   .wrap {
     width: 90%;
   }

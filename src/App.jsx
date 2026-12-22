@@ -44,6 +44,7 @@ function Header() {
         >
           <a href="#how">How it works</a>
           <a href="#network">Network</a>
+          <a href="#roadmap">Roadmap</a>
           <a href="#faq">FAQ</a>
         </nav>
         <LaunchApp />
@@ -196,23 +197,24 @@ function Network() {
           <small>Subnet 727</small>
           <h2>Who runs the network?</h2>
           <p>
-            Bittensor rewards participants for eligible pool activity and for
-            helping users submit withdrawals.
+            Confluxia is live on Bittensor EVM Testnet. The subnet currently
+            rewards miners for generating transaction traffic.
           </p>
         </div>
         <div className="roles">
           <article>
             <h3>Miners</h3>
             <p>
-              Miners link wallets to their Bittensor identities. Eligible
-              transactions contribute to their reward scores.
+              Miners link wallets to their Bittensor identities and generate
+              traffic by depositing and withdrawing testnet TAO.
             </p>
           </article>
           <article>
             <h3>Relayers</h3>
             <p>
               Relayers submit withdrawals using their own gas in exchange for a
-              fee. In public mode, staked miners can take on this role.
+              fee. Confluxia plans to make this the main role of miners as
+              adoption grows.
             </p>
           </article>
           <article>
@@ -225,6 +227,48 @@ function Network() {
         </div>
       </section>
     </div>
+  );
+}
+function Roadmap() {
+  return (
+    <section className="wrap block" id="roadmap">
+      <small>Roadmap</small>
+      <h2>From testnet to community governance</h2>
+      <ol className="timeline">
+        <li aria-current="step">
+          <small>01 · Current</small>
+          <h3>Testnet launch</h3>
+          <p>
+            Confluxia is live on testnet. Miners generate traffic by testing
+            deposits and withdrawals with testnet TAO.
+          </p>
+        </li>
+        <li>
+          <small>02 · Next</small>
+          <h3>Mainnet launch</h3>
+          <p>
+            Launch Confluxia on Bittensor EVM mainnet and open the pools to
+            users transferring TAO.
+          </p>
+        </li>
+        <li>
+          <small>03 · Planned</small>
+          <h3>Relayer mining</h3>
+          <p>
+            Once enough users request withdrawals, shift from traffic mining
+            to rewarding miners for relaying those withdrawals.
+          </p>
+        </li>
+        <li>
+          <small>04 · Planned</small>
+          <h3>Alpha governance</h3>
+          <p>
+            Make the subnet’s alpha token the governance token for Confluxia,
+            giving holders a voice in protocol decisions.
+          </p>
+        </li>
+      </ol>
+    </section>
   );
 }
 function FAQ() {
@@ -288,6 +332,7 @@ export default function App() {
         <Facts />
         <HowItWorks />
         <Network />
+        <Roadmap />
         <FAQ />
       </main>
       <footer>
