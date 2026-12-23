@@ -20,6 +20,10 @@ Edit page content in `src/App.jsx`, styles in `src/style.css`, and the particle 
 
 Run `yarn build` to generate the production site in `dist/`, then `yarn preview` to check it locally.
 
+## Settings
+
+`VITE_APP_URL` is where the **Launch app** button goes. It defaults to `https://app.confluxia.io` and is fixed when the site is built. See [.env.example](.env.example).
+
 ## Deploy
 
-`docker build -t confluxia-landing .` builds the site into an nginx image. In the Confluxia stack the `landing` Compose service runs it and the main nginx serves it at https://confluxia.io.
+`docker build -t confluxia-landing .` builds the site into an nginx image. Pass `--build-arg VITE_APP_URL=...` for another app address. In the Confluxia stack the `landing` Compose service runs it, taking the address from `PUBLIC_APP_URL` in the root `.env`, and the main nginx serves it at https://confluxia.io.
