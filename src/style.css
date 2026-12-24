@@ -74,6 +74,27 @@ nav {
   gap: 42px;
   color: #344664;
 }
+.community-links {
+  display: flex;
+  gap: 6px;
+}
+.community-links a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+}
+.community-links a:is(:hover, :focus-visible) {
+  background: #eaf4ff;
+  color: var(--blue);
+}
+.community-links svg {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+  stroke: none;
+}
 .button {
   justify-content: center;
   gap: 16px;
@@ -411,6 +432,16 @@ details p {
   }
   nav.open {
     display: grid;
+  }
+  footer .bar {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 20px 0;
+    row-gap: 10px;
+  }
+  footer .community-links {
+    order: 1;
+    width: 100%;
   }
   .hero {
     display: block;

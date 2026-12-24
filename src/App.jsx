@@ -22,6 +22,38 @@ function LaunchApp() {
     </a>
   );
 }
+function CommunityLinks() {
+  return (
+    <div className="community-links">
+      <a
+        href="https://discord.gg/cRpR3PTtsB"
+        aria-label="Join Confluxia on Discord"
+        title="Discord"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path
+            fillRule="evenodd"
+            d="M20.32 4.37a19.8 19.8 0 0 0-4.89-1.51l-.61 1.24a18.4 18.4 0 0 0-5.64 0l-.62-1.24a19.8 19.8 0 0 0-4.89 1.52C.58 9 .08 13.51.32 17.96a19.8 19.8 0 0 0 6 3.08l1.24-2.02a12 12 0 0 1-1.9-.92l.47-.37a14.5 14.5 0 0 0 11.74 0l.47.37a12 12 0 0 1-1.9.92l1.24 2.02a19.8 19.8 0 0 0 6-3.08c.32-5.16-.85-9.63-3.36-13.59ZM8 15.2a2 2.35 0 1 1 0-4.7 2 2.35 0 1 1 0 4.7Zm8 0a2 2.35 0 1 1 0-4.7 2 2.35 0 1 1 0 4.7Z"
+          />
+        </svg>
+      </a>
+      <a
+        href="https://github.com/confluxia"
+        aria-label="View Confluxia on GitHub"
+        title="GitHub"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <svg aria-hidden="true" viewBox="0 0 16 16">
+          <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.17-.89-1.17-.73-.49.05-.48.05-.48.8.06 1.22.83 1.22.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.35-1.02.08-2.12 0 0 .67-.22 2.2.82A7.65 7.65 0 0 1 8 3.87c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.43 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.19c0 .21.15.46.55.38A8 8 0 0 0 8 0Z" />
+        </svg>
+      </a>
+    </div>
+  );
+}
+
 function Header() {
   const [open, setOpen] = useState(false);
   const toggle = useRef(null);
@@ -118,7 +150,7 @@ function Facts() {
             </svg>
             Network
           </dt>
-          <dd>Bittensor EVM</dd>
+          <dd>Bittensor EVM Testnet</dd>
         </div>
         <div>
           <dt>
@@ -347,6 +379,7 @@ export default function App() {
       <footer>
         <div className="wrap bar">
           <Brand />
+          <CommunityLinks />
           <a href="#top">Back to top ↑</a>
         </div>
       </footer>
